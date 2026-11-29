@@ -27,7 +27,7 @@
 <td width="50%" valign="top">
 <a href="https://parada799.vercel.app"><img src="assets/projetos/oficina.jpg" alt="Site da oficina com o botão de orçamento pelo WhatsApp" width="100%"></a>
 <h3>Sistema para Oficina Mecânica</h3>
-<b>Cliente real, em produção.</b> A oficina, em Irajá (RJ), não aparecia nas pesquisas e não tinha registro centralizado dos veículos. Fiz sozinho, do levantamento com o dono ao deploy: site com domínio próprio, páginas por serviço e SEO local verificado no Google Search Console, e gestão de ordens de serviço, clientes e veículos com Row Level Security, testes e CI. Infraestrutura no nome do cliente, com deploy sem acesso à conta dele. Vendido por contrato e já com mais de 20 veículos cadastrados. Orçamento pelo WhatsApp Cloud API pronto para ativação.
+<b>Cliente real, em produção.</b> A oficina, em Irajá (RJ), não aparecia nas pesquisas e não tinha registro centralizado dos veículos. Fiz sozinho, do levantamento com o dono ao deploy: site com domínio próprio, páginas por serviço e SEO local verificado no Google Search Console, e gestão de ordens de serviço, clientes e veículos com Row Level Security, testes e CI. Infraestrutura no nome do cliente, com deploy sem acesso à conta dele. Vendido por contrato e já com mais de 20 veículos cadastrados. Integração do orçamento com o WhatsApp Cloud API em implantação.
 <br><br>
 <sub>Next.js 15 · React 19 · TypeScript · PostgreSQL · Redis</sub>
 <br><br>
