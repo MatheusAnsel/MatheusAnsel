@@ -71,7 +71,7 @@ Dados reais do Banco Central: ETL agendado e idempotente, API com cache em Redis
 
 CI no GitHub Actions (tipos, lint, testes e build) em 4 projetos. ITSM, Syre e brasil-econ-dashboard têm as principais decisões de arquitetura registradas em ADRs, na pasta `docs/adr` de cada repositório.
 
-**Também no GitHub:** [agendamento-api](https://github.com/MatheusAnsel/agendamento-api), API de agendamento multi-tenant em FastAPI e PostgreSQL com testes em pytest e Docker, e [suporte-ti-lab](https://github.com/MatheusAnsel/suporte-ti-lab), laboratório de suporte com Active Directory, GPO, rotinas em PowerShell e GLPI com SLA seguindo o ITIL 4.
+**Também no GitHub:** [payment-patterns-api](https://github.com/MatheusAnsel/payment-patterns-api), API de pagamentos em Java 21 e Spring Boot com padrões de projeto, 72 testes e CI, feita no Bootcamp Itaú Java com IA (DIO); [agendamento-api](https://github.com/MatheusAnsel/agendamento-api), API de agendamento multi-tenant em FastAPI e PostgreSQL com testes em pytest e Docker; e [suporte-ti-lab](https://github.com/MatheusAnsel/suporte-ti-lab), laboratório de suporte com Active Directory, GPO, rotinas em PowerShell e GLPI com SLA seguindo o ITIL 4.
 
 ## Agora
 
@@ -103,7 +103,7 @@ Inglês técnico intermediário.
 | Área | Ferramentas |
 |---|---|
 | Análise de sistemas | Levantamento de requisitos, regras de negócio, casos de uso e UML, implantação e sustentação |
-| Back-end | Node.js, Express, NestJS, Python (FastAPI), APIs REST, OpenAPI, JWT, Prisma, Zod, Clean Architecture |
+| Back-end | Node.js, Express, NestJS, Python (FastAPI), Java e Spring Boot (projetos de estudo), APIs REST, OpenAPI, JWT, Prisma, Zod, Clean Architecture |
 | Front-end | React, Next.js (App Router), TypeScript, Tailwind CSS |
 | Banco de dados | PostgreSQL, Redis, MySQL, modelagem relacional, migrações |
 | Dados | SQL, Python (pandas), Excel avançado (tabelas dinâmicas, Power Query), Power BI |
@@ -116,6 +116,7 @@ Inglês técnico intermediário.
 
 ## Certificações e cursos
 
+- Bootcamp Itaú Java com Inteligência Artificial, DIO (2026)
 - Fundamentos da Análise de Dados, Cisco Networking Academy (2026)
 - Data Science Essentials with Python, Cisco Networking Academy (2026)
 - AWS Cloud Practitioner Essentials, Amazon Web Services (2026, curso com certificado de conclusão)
